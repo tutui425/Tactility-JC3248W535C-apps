@@ -1,6 +1,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <stdbool.h>
+#include <stdint.h>
 #include <tt_app.h>
 #include <tt_lvgl_toolbar.h>
 #define N 12
