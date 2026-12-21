@@ -14,6 +14,7 @@ Do not flash `.app` packages with esptool. They are application packages, not fi
 ## Applications
 
 - `BatteryMonitor/`: battery monitor UI prototype; actual ADC reading is unavailable because the v0.7.0 firmware does not export the ADC APIs to external apps.\n- `Calculator/`: basic four-operation calculator.\n- `Snake/`: simple touch-button Snake game.\n- `TwoEleven/`: 4x4 2048 puzzle.
+- `Gallery/`: initial SD-card image browser prototype (JPG/JPEG/PNG/BMP).
 
 ## Build environment
 
