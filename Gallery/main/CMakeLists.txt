@@ -1,0 +1,2 @@
+file(GLOB_RECURSE SOURCE_FILES Source/*.cpp)
+idf_component_register(SRCS ${SOURCE_FILES} INCLUDE_DIRS Source REQUIRES TactilitySDK lvgl-module)
